@@ -142,8 +142,6 @@ app.post('/webhook/meta', async (req, res) => {
         await sendWhatsAppMessage(ADMIN_PHONE, `🆘 YENİ MÜŞTERİ İHTİYAÇ TALEBİ (#${reqId})\nMüşteri Tel: ${from}\nİhtiyaç: "${detail}"\n\nYönlendirmek İçin:\nIS-PASLA ${reqId} | UstaTelefonu`);
         return res.sendStatus(200);
     }
-
-Kodu dikkatli kullanın.
 if (upperText.startsWith('TAKAS-GONDER:')) {
 const [targetPhone, amountStr, note] = text.substring(13).split('|').map(s => s.trim());
 const amount = parseInt(amountStr || '0', 10);
@@ -332,6 +330,5 @@ app.get('/qr-image/:tenantId', (req, res) => {
 res.type('png');
 QRCode.toFileStream(res, ${BASE_URL}/q/${req.params.tenantId}, { width: 450, margin: 2 });
 });
-
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => console.log(🚀 QRKalkan v2.1 Tam Sistem ${PORT} portunda yayında!));
+app.listen(PORT, '0.0.0.0', () => console.log(🚀 QRKalkan v2.1 Tam Sistem ${PORT} portunda yayında!));
