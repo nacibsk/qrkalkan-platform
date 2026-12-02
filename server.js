@@ -332,3 +332,6 @@ app.get('/qr-image/:tenantId', (req, res) => {
 res.type('png');
 QRCode.toFileStream(res, ${BASE_URL}/q/${req.params.tenantId}, { width: 450, margin: 2 });
 });
+
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => console.log(🚀 QRKalkan v2.1 Tam Sistem ${PORT} portunda yayında!));
